@@ -1,0 +1,24 @@
+PODS:
+  - DropDown (2.3.13)
+  - Google-Mobile-Ads-SDK (12.2.0):
+    - GoogleUserMessagingPlatform (>= 1.1)
+  - GoogleUserMessagingPlatform (3.0.0)
+
+DEPENDENCIES:
+  - DropDown
+  - Google-Mobile-Ads-SDK
+
+SPEC REPOS:
+  trunk:
+    - DropDown
+    - Google-Mobile-Ads-SDK
+    - GoogleUserMessagingPlatform
+
+SPEC CHECKSUMS:
+  DropDown: 8a2116376c1981888557f72ec2ffc9a5e0e456ec
+  Google-Mobile-Ads-SDK: 1dfb0c3cb46c7e2b00b0f4de74a1e06d9ea25d67
+  GoogleUserMessagingPlatform: f8d0cdad3ca835406755d0a69aa634f00e76d576
+
+PODFILE CHECKSUM: 71d80c0f9a3ca279ace1ce6e909405fe7555e5ee
+
+COCOAPODS: 1.15.2
